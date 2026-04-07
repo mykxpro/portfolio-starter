@@ -1,0 +1,32 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0E13"/>
+      <stop offset="1" stop-color="#131922"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1400" height="900" fill="url(#bg)"/>
+  <rect x="80" y="80" width="1240" height="740" rx="30" fill="#11161D" stroke="#2A313A" stroke-width="2"/>
+
+  <rect x="170" y="190" width="1060" height="520" rx="26" fill="#0F141B" stroke="#252D37"/>
+
+  <circle cx="420" cy="450" r="86" fill="#141B25" stroke="#303949" stroke-width="2"/>
+  <circle cx="700" cy="450" r="86" fill="#141B25" stroke="#303949" stroke-width="2"/>
+  <circle cx="980" cy="450" r="86" fill="#141B25" stroke="#303949" stroke-width="2"/>
+
+  <line x1="506" y1="450" x2="614" y2="450" stroke="#3D4757" stroke-width="4"/>
+  <line x1="786" y1="450" x2="894" y2="450" stroke="#3D4757" stroke-width="4"/>
+
+  <polyline points="360,470 405,420 445,455 490,405"
+    fill="none" stroke="#78DFC2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="640,470 685,420 725,455 770,405"
+    fill="none" stroke="#87A5FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="920,470 965,420 1005,455 1050,405"
+    fill="none" stroke="#C2CCD8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="300" y="610" width="800" height="20" rx="10" fill="#1E2630"/>
+  <rect x="300" y="610" width="280" height="20" rx="10" fill="#78DFC2"/>
+  <rect x="620" y="610" width="220" height="20" rx="10" fill="#87A5FF"/>
+  <rect x="860" y="610" width="180" height="20" rx="10" fill="#A0AAB8"/>
+</svg>

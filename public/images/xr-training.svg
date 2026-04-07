@@ -1,0 +1,27 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0E13"/>
+      <stop offset="1" stop-color="#131922"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1400" height="900" fill="url(#bg)"/>
+  <rect x="80" y="80" width="1240" height="740" rx="30" fill="#11161D" stroke="#2A313A" stroke-width="2"/>
+
+  <rect x="170" y="190" width="1060" height="520" rx="26" fill="#0F141B" stroke="#252D37"/>
+
+  <rect x="360" y="340" width="680" height="220" rx="110" fill="#131A23" stroke="#303947" stroke-width="2"/>
+  <rect x="430" y="400" width="540" height="100" rx="50" fill="#0D1218" stroke="#2A3340"/>
+
+  <circle cx="520" cy="450" r="18" fill="#78DFC2"/>
+  <circle cx="880" cy="450" r="18" fill="#87A5FF"/>
+
+  <line x1="450" y1="590" x2="950" y2="590" stroke="#29313B" stroke-width="2"/>
+  <line x1="500" y1="640" x2="900" y2="640" stroke="#29313B" stroke-width="2"/>
+
+  <rect x="520" y="250" width="360" height="46" rx="23" fill="#141C26" stroke="#2E3642"/>
+  <circle cx="560" cy="273" r="7" fill="#78DFC2"/>
+  <circle cx="588" cy="273" r="7" fill="#87A5FF"/>
+  <circle cx="616" cy="273" r="7" fill="#C2CCD8"/>
+</svg>
